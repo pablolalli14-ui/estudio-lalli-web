@@ -1,0 +1,63 @@
+{
+  "slug": "amparo-salud",
+  "area": "salud",
+  "legacy": "familia",
+
+  "titulo": "Amparo de Salud contra Obra Social o Prepaga | Lalli & Asoc",
+  "descripcion": "Abogado para amparo de salud: obra social, prepaga, PAMI o IOMA que niega o demora medicamentos, cirugías, tratamientos o internación. Consulta virtual.",
+
+  "h1": "Amparo de Salud contra obra social o prepaga",
+  "bajada": "¿Tu obra social o prepaga te niega o demora un medicamento, una cirugía, un tratamiento o una internación? Intimamos, iniciamos el amparo y, si hay urgencia, pedimos una medida cautelar.",
+
+  "sintesis": [
+    "Obras sociales, prepagas, PAMI e IOMA",
+    "Cautelar cuando la demora pone en riesgo la salud",
+    "Consulta presencial o por videollamada"
+  ],
+
+  "servicios_titulo": "Qué reclamamos",
+  "servicios": [
+    { "titulo": "Medicamentos",
+      "texto": "Cobertura de medicamentos indicados por tu médico, incluidos los de alto costo o los que la obra social demora con trámites interminables." },
+    { "titulo": "Cirugías, prótesis e internación",
+      "texto": "Autorización de cirugías, prótesis, internación e internación domiciliaria cuando la cobertura se niega o no llega a tiempo." },
+    { "titulo": "Tratamientos y estudios",
+      "texto": "Tratamientos oncológicos, de fertilidad, de salud mental y estudios de diagnóstico que la obra social o la prepaga rechaza." },
+    { "titulo": "PAMI, IOMA, obras sociales y prepagas",
+      "texto": "Reclamamos contra el que corresponda a tu cobertura. Revisamos tu caso para definir el reclamo y el juzgado correcto." }
+  ],
+
+  "proceso": [
+    { "titulo": "Revisión del caso",
+      "texto": "Revisamos la orden médica, la historia clínica y la negativa o la demora (nota, mail o número de gestión) para definir si el amparo es viable y qué tan urgente es." },
+    { "titulo": "Intimación y amparo",
+      "texto": "Intimamos a la obra social o prepaga. Si no cumple, iniciamos el amparo y, si la demora pone en riesgo tu salud, pedimos una medida cautelar." },
+    { "titulo": "Cumplimiento",
+      "texto": "Controlamos que la cobertura se cumpla y, si sigue el incumplimiento, pedimos las medidas para que la obra social cumpla." }
+  ],
+
+  "faq": [
+    { "pregunta": "¿Qué necesito para empezar?",
+      "respuesta": "La orden o indicación del médico, tu credencial de la obra social o prepaga y lo que tengas de la negativa o la demora: una nota, un mail o un número de reclamo." },
+    { "pregunta": "¿Qué pasa si es urgente?",
+      "respuesta": "Si la demora pone en riesgo tu salud, pedimos una medida cautelar para que la cobertura se dé mientras se tramita el amparo." },
+    { "pregunta": "¿Tengo que ir al estudio?",
+      "respuesta": "No. La consulta puede ser presencial en Florencio Varela o por videollamada, y los documentos se mandan por WhatsApp o mail." }
+  ],
+
+  "cierre_titulo": "¿Te niegan o demoran una cobertura de salud?",
+  "cierre_texto": "Escribinos por WhatsApp y contanos qué pasó. Revisamos tu caso.",
+
+  "wa_texto": "Hola, quisiera consultar por un amparo de salud.",
+  "wa_texto_ads": "Hola, los contacto por el anuncio de amparos de salud",
+
+  "foto": {
+    "archivo": "foto-perfil.jpg",
+    "alt": "Pablo Lalli, abogado, amparos de salud",
+    "titulo": "Te atiende el abogado que lleva tu caso",
+    "texto": "Soy Pablo Lalli. En un amparo de salud el tiempo importa: la consulta, el reclamo y cada paso del expediente los llevo yo, sin pasarte de mano en mano."
+  },
+
+  "conversion_visita": "AW-17938773454/I7UeCMOy3MAdEM7r7-lC",
+  "conversion_whatsapp": "AW-17938773454/5UbwCNu74MAdEM7r7-lC"
+}

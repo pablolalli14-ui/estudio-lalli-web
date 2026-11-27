@@ -28,9 +28,10 @@
     divorcio:     { visita: null, whatsapp: null, legacy: LEGACY.familia },
     regimen:      { visita: null, whatsapp: null, legacy: LEGACY.familia },
     sucesiones:   { visita: null, whatsapp: null, legacy: LEGACY.familia },
-    penal:        { visita: null, whatsapp: "AW-17938773454/CbwfCIiUh60dEM7r7-lC", legacy: LEGACY.penal },
-    discapacidad: { visita: null, whatsapp: null, legacy: LEGACY.familia },
-    familia:      { visita: null, whatsapp: null, legacy: LEGACY.familia },
+    penal:        { visita: "AW-17938773454/uQBDCLqy3MAdEM7r7-lC", whatsapp: "AW-17938773454/CbwfCIiUh60dEM7r7-lC", legacy: LEGACY.penal },
+    discapacidad: { visita: "AW-17938773454/_QxmCL2y3MAdEM7r7-lC", whatsapp: "AW-17938773454/nU-sCMCy3MAdEM7r7-lC", legacy: LEGACY.familia },
+    familia:      { visita: "AW-17938773454/3-gnCLSy3MAdEM7r7-lC", whatsapp: "AW-17938773454/M_2qCLey3MAdEM7r7-lC", legacy: LEGACY.familia },
+    salud:        { visita: "AW-17938773454/I7UeCMOy3MAdEM7r7-lC", whatsapp: "AW-17938773454/5UbwCNu74MAdEM7r7-lC", legacy: LEGACY.familia },
     home:         { visita: null, whatsapp: null, legacy: LEGACY.familia }
   };
   // El área sale de la RUTA, no del utm_campaign. Antes salía del UTM y caía en
@@ -46,6 +47,7 @@
     if (p.indexOf("penal") !== -1) return "penal";
     if (p.indexOf("discapacidad") !== -1) return "discapacidad";
     if (p.indexOf("familia") !== -1) return "familia";
+    if (p.indexOf("salud") !== -1) return "salud";
     return 'home';
   }
   function enviarConversion(evento, etiqueta) {
@@ -90,6 +92,7 @@
     penal:        "Hola, tengo una consulta penal",
     discapacidad: "Hola, quisiera consultar por un amparo de salud por discapacidad",
     familia:      "Hola, tengo una consulta de familia",
+    salud:        "Hola, los contacto por el anuncio de amparos de salud",
     reclaman:     "Hola, me reclaman alimentos y los contacto por el anuncio",
     acuerdo:      "Hola, quiero pagar la cuota y ver a mis hijos, los contacto por el anuncio",
     home:         "Hola, los contacto por el anuncio en Florencio Varela"
